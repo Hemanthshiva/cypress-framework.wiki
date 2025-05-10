@@ -1,0 +1,1 @@
+[![Cypress Tests using Cypress Docker Image](https://github.com/Hemanthshiva/cypress-framework/actions/workflows/main.yml/badge.svg?branch=main&event=status)](https://github.com/Hemanthshiva/cypress-framework/actions/workflows/main.yml)
